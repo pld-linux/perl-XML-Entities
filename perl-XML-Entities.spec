@@ -7,13 +7,13 @@
 Summary:	XML::Entities - Decode strings with XML entities
 Summary(pl.UTF-8):	XML::Entities - dekodowania łańcuchów znaków zawierających encje XML
 Name:		perl-XML-Entities
-Version:	1.0001
+Version:	1.0002
 Release:	1
 # same as perl
 License:	GPL v1+ or Artistic
 Group:		Development/Languages/Perl
 Source0:	http://www.cpan.org/modules/by-module/XML/%{pdir}-%{pnam}-%{version}.tar.gz
-# Source0-md5:	b989ba88e488fddb6ac99f6be4304220
+# Source0-md5:	51e55dea3348d64e0c474c5fe6dac495
 URL:		http://search.cpan.org/dist/XML-Entities/
 BuildRequires:	perl-Module-Build
 BuildRequires:	perl-devel >= 1:5.8.0
